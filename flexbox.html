@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 1: Flexbox</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="contenedor-principal">
+    <h1>Ejercicio 1: Maquetación con Flexbox</h1>
+    <p class="descripcion">Tarjetas organizadas con <code>display: flex</code>. Usá los botones para ordenar o resaltar las más baratas.</p>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="flexbox.html">Ejercicio 1</a>
+      <a href="personas.html">Ejercicio 2</a>
+      <a href="react.html">Ejercicio 3</a>
+    </nav>
+
+    <div class="seccion">
+      <h2>Frutas de estación</h2>
+
+      <div class="botones">
+        <button id="btn-orden-az">Ordenar A-Z</button>
+        <button id="btn-orden-precio">Ordenar por precio</button>
+        <button id="btn-resaltar">Resaltar baratas (&lt; $500)</button>
+      </div>
+
+      <div class="flex-container" id="flex-container"></div>
+    </div>
+  </div>
+
+  <script src="flexbox.js"></script>
+
+</body>
+</html>
