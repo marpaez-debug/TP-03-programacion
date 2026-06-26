@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+.contenedor-principal {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+p.descripcion {
+  color: #444;
+  margin-bottom: 16px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 6px 16px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  color: #333;
+  background: #f5f5f5;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  background: #e0e0e0;
+}
+
+.seccion {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+}
+
+button {
+  background-color: #1a73e8;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1558b0;
+}
+
+/* ---------- index.html ---------- */
+.tarjetas-inicio {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.tarjeta-inicio {
+  flex: 1 1 200px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.tarjeta-inicio h3 {
+  margin: 0 0 8px 0;
+}
+
+.tarjeta-inicio a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* ---------- flexbox.html ---------- */
+.botones {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+}
+
+.flex-card {
+  flex: 1 1 180px;
+  max-width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  background: #fafafa;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.flex-card:hover {
+  transform: translateY(-3px);
+}
+
+.flex-card.destacada {
+  background-color: #fff3cd;
+  border-color: #e8c468;
+}
+
+.flex-card .icono {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.flex-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+}
+
+.flex-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* ---------- personas.html y react.html (tabla + formulario) ---------- */
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: flex-end;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.campo input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 130px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background-color: #f5f5f5;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.btn-eliminar {
+  background-color: #d9534f;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+}
+
+.btn-eliminar:hover {
+  background-color: #b52b27;
+}
+
+.sin-datos {
+  color: #888;
+  font-style: italic;
+  padding: 10px 0;
+}
