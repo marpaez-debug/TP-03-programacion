@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 3: Personas con React</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="contenedor-principal">
+    <h1>Ejercicio 3: Formulario y tabla de personas con React</h1>
+    <p class="descripcion">La misma funcionalidad del Ejercicio 2, resuelta con componentes y estado de React.</p>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="flexbox.html">Ejercicio 1</a>
+      <a href="personas.html">Ejercicio 2</a>
+      <a href="react.html">Ejercicio 3</a>
+    </nav>
+
+    <div class="seccion">
+      <div id="root"></div>
+    </div>
+  </div>
+
+  <!-- React y Babel via CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.22.20/babel.min.js"></script>
+
+  <!-- Logica de React separada en su archivo -->
+  <script type="text/babel" src="react.jsx"></script>
+
+</body>
+</html>
