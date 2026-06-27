@@ -54,7 +54,11 @@ document.getElementById("btn-agregar").addEventListener("click", function() {
     mensajeError.textContent = "Completá todos los campos antes de agregar.";
     return;
   }
-
+if (parseFloat(edad) <= 0 || parseFloat(altura) <= 0 || parseFloat(peso) <= 0) {
+    mensajeError.textContent = "Edad, altura y peso deben ser valores mayores a cero.";
+    return;
+  }
+  
   mensajeError.textContent = "";
 
   personas.push({

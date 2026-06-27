@@ -36,7 +36,11 @@ function Formulario(props) {
       setError("Completá todos los campos antes de agregar.");
       return;
     }
-
+    
+if (parseFloat(edad) <= 0 || parseFloat(altura) <= 0 || parseFloat(peso) <= 0) {
+  setError("Edad, altura y peso deben ser valores mayores a cero.");
+  return;
+}
     setError("");
 
     onAgregar({
